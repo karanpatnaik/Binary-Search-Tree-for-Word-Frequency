@@ -1,0 +1,21 @@
+# Build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+
+# Executables
+*.out
+p3
+
+# Make intermediates
+*.dep
+
+# Editor/OS
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
